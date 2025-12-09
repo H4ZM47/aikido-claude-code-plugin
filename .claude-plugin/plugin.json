@@ -1,0 +1,13 @@
+{
+  "name": "aikido-security",
+  "version": "2.0.0",
+  "description": "Claude Code plugin for Aikido Security API - vulnerability tracking, auto-remediation, compliance reporting, git-based analytics, and 34 MCP tools",
+  "author": {
+    "name": "Alex"
+  },
+  "commands": "./commands/",
+  "agents": "./agents/",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./.mcp.json"
+}

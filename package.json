@@ -1,0 +1,33 @@
+{
+  "name": "aikido-claude-code-plugin",
+  "version": "0.1.0",
+  "description": "Claude Code plugin for Aikido Security API integration",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/",
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "aikido",
+    "security",
+    "mcp"
+  ],
+  "author": "Alex",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
