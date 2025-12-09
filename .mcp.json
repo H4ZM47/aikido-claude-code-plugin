@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aikido": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"],
+      "env": {
+        "AIKIDO_CLIENT_ID": "${AIKIDO_CLIENT_ID}",
+        "AIKIDO_CLIENT_SECRET": "${AIKIDO_CLIENT_SECRET}"
+      }
+    }
+  }
+}

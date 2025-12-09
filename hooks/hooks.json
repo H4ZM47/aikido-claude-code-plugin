@@ -1,0 +1,22 @@
+{
+  "$schema": "https://claude.ai/claude-code/hooks-schema.json",
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "command": "node dist/hooks/session-start.js",
+      "description": "Load security issues on session start (contextual/proactive mode)"
+    },
+    {
+      "event": "PreToolExecution",
+      "tools": ["Write", "Edit"],
+      "command": "node dist/hooks/pre-edit.js \"$FILE_PATH\"",
+      "description": "Check for security issues before editing files (proactive mode only)"
+    },
+    {
+      "event": "PostToolExecution",
+      "tools": ["Read"],
+      "command": "node dist/hooks/post-read.js \"$FILE_PATH\"",
+      "description": "Mention security issues after reading files (contextual/proactive mode)"
+    }
+  ]
+}
